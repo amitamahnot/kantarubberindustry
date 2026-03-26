@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply transition-colors duration-300;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-8 py-3 bg-industrial-orange text-white font-bold rounded-sm border-2 border-transparent hover:bg-transparent hover:border-industrial-orange hover:text-industrial-orange transition-all duration-300 inline-block text-center;
+  }
+  .btn-secondary {
+    @apply px-8 py-3 bg-transparent border-2 border-white text-white font-bold rounded-sm hover:bg-white hover:text-industrial-charcoal transition-all duration-300 inline-block text-center;
+  }
+  .section-title {
+    @apply text-3xl md:text-5xl font-montserrat font-bold mb-8 leading-tight;
+  }
+  .card {
+    @apply bg-white dark:bg-industrial-charcoal-light border border-gray-100 dark:border-gray-800 rounded-sm p-6 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2;
+  }
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-industrial-charcoal;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-industrial-blue hover:bg-industrial-blue-light rounded-full;
+}
